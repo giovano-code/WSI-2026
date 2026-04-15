@@ -1,3 +1,3 @@
 <?php
-echo "coba coba"
+echo "mbak manah"
 ?>
